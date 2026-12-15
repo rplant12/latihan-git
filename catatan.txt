@@ -1,1 +1,2 @@
 Hallo ini catatan pertama saya
+Hari ini saya belajar Git, ternyata seru juga!
